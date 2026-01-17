@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roster | HangTuf 10U Fastpitch</title>
+  <meta name="description" content="HangTuf 10U Fastpitch roster and player positions." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="HangTuf Home">
+        <span class="brand-mark">HT</span>
+        <span class="brand-text">
+          <strong>HangTuf</strong>
+          <small>10U Fastpitch • Jackson, MI</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="roster.html">Roster</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Roster</h1>
+        <p class="sub">HangTuf 10U Fastpitch — player positions and roles.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card player">
+          <div class="avatar">AL</div>
+          <h2>Ariana Lewis</h2>
+          <p class="muted">Pitcher • Right Field</p>
+          <ul class="chips">
+            <li>Pitching</li><li>Outfield</li>
+          </ul>
+        </article>
+
+        <article class="card player">
+          <div class="avatar">RZ</div>
+          <h2>Ryder Zagata</h2>
+          <p class="muted">Center Field</p>
+          <ul class="chips">
+            <li>Outfield</li><li>CF</li>
+          </ul>
+        </article>
+
+        <article class="card player">
+          <div class="avatar">OL</div>
+          <h2>Oakleigh Lewis</h2>
+          <p class="muted">Utility • Backup Catcher</p>
+          <ul class="chips">
+            <li>Utility</li><li>Catcher</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="banner">
+        <div>
+          <h3>Add more players</h3>
+          <p class="sub">Send me names + positions and I’ll drop them in perfectly.</p>
+        </div>
+        <a class="btn ghost" href="contact.html">Update Info</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>HangTuf 10U Fastpitch</strong>
+        <div class="muted">Jackson, Michigan</div>
+      </div>
+      <div class="muted">© <span id="y"></span> HangTuf</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

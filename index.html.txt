@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HangTuf 10U Fastpitch | Jackson, MI</title>
+  <meta name="description" content="HangTuf 10U Fastpitch softball team from Jackson, Michigan. Roster, updates, and contact info." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="HangTuf Home">
+        <span class="brand-mark">HT</span>
+        <span class="brand-text">
+          <strong>HangTuf</strong>
+          <small>10U Fastpitch • Jackson, MI</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="roster.html">Roster</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <p class="pill">10U Fastpitch • Jackson, Michigan</p>
+          <h1>HangTuf Softball</h1>
+          <p class="sub">
+            A competitive 10U fastpitch team focused on fundamentals, hustle, and having fun.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="roster.html">Meet the Team</a>
+            <a class="btn ghost" href="contact.html">Contact / Tryouts</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-num">10U</div>
+              <div class="stat-label">Fastpitch</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">Jackson</div>
+              <div class="stat-label">Michigan</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">HangTuf</div>
+              <div class="stat-label">Organization</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="side-card">
+          <h2>Updates</h2>
+          <ul class="list">
+            <li><strong>Next practice:</strong> (add date/time)</li>
+            <li><strong>Next tournament:</strong> (add location)</li>
+            <li><strong>Team message:</strong> “Play hard. Be great teammates.”</li>
+          </ul>
+
+          <div class="callout">
+            <h3>Want to join?</h3>
+            <p>We’re always looking for hardworking players and supportive families.</p>
+            <a class="btn small" href="contact.html">Ask about tryouts</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>About HangTuf 10U</h2>
+          <p class="sub">
+            We’re a Jackson-area 10U fastpitch team building strong fundamentals, confidence, and team culture.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>Development</h3>
+            <p>Skills-first approach: hitting, fielding, throwing mechanics, and game IQ.</p>
+          </div>
+          <div class="card">
+            <h3>Competition</h3>
+            <p>We push for growth through strong reps, scrimmages, and tournaments.</p>
+          </div>
+          <div class="card">
+            <h3>Culture</h3>
+            <p>Hustle, respect, and being great teammates—on and off the field.</p>
+          </div>
+        </div>
+
+        <div class="banner">
+          <div>
+            <h3>Roster</h3>
+            <p class="sub">See positions and player roles.</p>
+          </div>
+          <a class="btn primary" href="roster.html">View Roster</a>
+        </div>
+
+        <div class="section-head" style="margin-top:28px;">
+          <h2>Schedule (optional)</h2>
+          <p class="sub">Add practices, games, and tournament dates here.</p>
+        </div>
+
+        <div class="card">
+          <div class="table">
+            <div class="row header">
+              <div>Date</div><div>Event</div><div>Location</div><div>Time</div>
+            </div>
+            <div class="row">
+              <div>(MM/DD)</div><div>Practice</div><div>(Field name)</div><div>(Time)</div>
+            </div>
+            <div class="row">
+              <div>(MM/DD)</div><div>Tournament</div><div>(City, MI)</div><div>(Time)</div>
+            </div>
+            <div class="row">
+              <div>(MM/DD)</div><div>Game</div><div>(Opponent)</div><div>(Time)</div>
+            </div>
+          </div>
+          <p class="fineprint">Tip: replace placeholders with real dates as you get them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Photos (optional)</h2>
+          <p class="sub">Drop a few team photos in a folder and link them here.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="photo ph"></div>
+          <div class="photo ph"></div>
+          <div class="photo ph"></div>
+        </div>
+        <p class="fineprint">When you’re ready, I can show you how to add a real photo gallery in 2 minutes.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>HangTuf 10U Fastpitch</strong>
+        <div class="muted">Jackson, Michigan</div>
+      </div>
+      <div class="muted">© <span id="y"></span> HangTuf</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

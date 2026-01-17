@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | HangTuf 10U Fastpitch</title>
+  <meta name="description" content="Contact HangTuf 10U Fastpitch about tryouts, scheduling, and questions." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="HangTuf Home">
+        <span class="brand-mark">HT</span>
+        <span class="brand-text">
+          <strong>HangTuf</strong>
+          <small>10U Fastpitch • Jackson, MI</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="roster.html">Roster</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Contact</h1>
+        <p class="sub">Tryouts, scheduling, sponsorships, or general questions.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>Reach out</h2>
+          <p class="muted">Replace these with your real contact details.</p>
+
+          <div class="contact-box">
+            <div><strong>Email:</strong> <a href="mailto:hangtuf10u@example.com">hangtuf10u@example.com</a></div>
+            <div><strong>Phone/Text:</strong> <a href="tel:+15175551234">(517) 555-1234</a></div>
+            <div><strong>Home base:</strong> Jackson, MI</div>
+          </div>
+
+          <div class="callout" style="margin-top:16px;">
+            <h3>Tryouts</h3>
+            <p>If you’re interested in joining, include player name, birth year, positions, and experience.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Quick message (optional)</h2>
+          <p class="muted">
+            This form uses “mailto:” and opens the visitor’s email app (no backend needed).
+          </p>
+
+          <form class="form" action="mailto:hangtuf10u@example.com" method="post" enctype="text/plain">
+            <label>
+              Name
+              <input name="name" placeholder="Parent/Guardian name" />
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" placeholder="you@email.com" />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="6" placeholder="Tell us what you need (tryouts, schedule, etc.)"></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send</button>
+            <p class="fineprint">
+              Want a “real” form that submits without opening email? I can set it up with free Netlify Forms.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>HangTuf 10U Fastpitch</strong>
+        <div class="muted">Jackson, Michigan</div>
+      </div>
+      <div class="muted">© <span id="y"></span> HangTuf</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
